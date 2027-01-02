@@ -1,0 +1,15 @@
+[package]
+name = "rstl-wizard"
+version = "0.2.0"
+edition = "2021"
+description = "ratl-based installer for rstl.sway frugal systems"
+license = "MIT"
+
+[dependencies]
+serde_json = "1"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
+opt-level = "z"
